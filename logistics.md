@@ -8,6 +8,16 @@ Venue:
 
 Type of event: _[in person, virtual, hybrid]_
 
+## Schedule 
+
+Set-up time: 
+
+Event start time: 
+
+Event end time: 
+
+Tear-down time:  
+
 ## Venue
 
 > _Capture notes on venue, including final decision on venue, and any relevant links to contracts or agreements._
