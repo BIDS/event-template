@@ -1,68 +1,43 @@
-# Event: [Name] Engagement
+# Audience
 
-## Audience Outreach
+:::{important} Summary
+* Invite process **TBD** [invite-only, open registration, public, application] , calendar hold to everyone invited
+* Registrations collected through **TBD**: *insert link here* [Luma, I-school website, google form, email response
+:::
 
-> _How will this event be promoted? Identify specific channels that will be used._
+## Invited guests (Last updated [ADD Date])
 
-_[Enter specific channel information here]_
+This event is [invite process **TBD**] and everyone invited will receive a calendar hold.
 
-**Additional outreach notes:**
+| Channel | Audience | Invited by | # Invited | # Replied | # Attending | Notes |
+| ------- | -------- | ---------- | --------- | --------- | ----------- | ----- |
+| BIDS Mailing List(s) | **TBD** | **TBD** |  |  |  | [ADD mailing lists addresses] |
+| Individual email | **TBD** | **TBD** |  |  |  |  | 
+| Applications | **TBD** | **TBD** |  |  |  |  | 
+| Database invites | **TBD** | **TBD** |  |  |  |  | 
+| I-school websites | **TBD** | **TBD** |  |  |  |  | 
+| OSPO websites | **TBD** | **TBD** |  |  |  |  | 
+| Promotional outlets | **TBD** | **TBD** |  |  |  |  | 
 
-_[Enter any additional details here]_
+### Numbers to date
 
-## Audience Engagement
+*Summary from CRM will appear here -- or table updated per week update*
 
-> _How will the audience be engaged before, during, and after the event? Select all that apply._
-
-**Selected engagement methods:**
-
-- [ ] Polling
-- [ ] Quizzes
-- [ ] Pre Q&A
-- [ ] Live Q&A
-- [ ] Live chat
-- [ ] Video sharing
-- [ ] Participant list visible
-- [ ] Shared attendee list (with contact info, social media links)
-- [ ] Shoutouts to acknowledge participants in the room and behind screen
-- [ ] Breakout room discussions ("virtual cocktail tables")
-- [ ] Ice breakers
-- [ ] Ask guests to prepare: wear blue and gold, bring an object to share/display, bring a "virtual offering", bring a beverage (coffee chat, happy hour)
-- [ ] Event is recorded and offered as video on demand (VOD)
-- [ ] Send things to people in advance (branded masks, headphones, campaign or bear pins)
-
-**Additional engagement notes:**
-
-_[Enter any additional details here]_
-
-## Registration and Attendance
-
-> _What platform will be used to track registration and attendance, and what fields are needed? Update with links to registration applications and decisions, and attendance sheets._
-
-_[Enter application information and relevant links here.]_
-
-## Follow Ups
-
-**Post-event**
-> _What is the follow-up? Is there a survey? Call to action?_
-
-_[Enter your response here]_
+| Date updated | # Invited | # Replied | # Attending |
+| ---- | ----- | ---- | ---- |
+| *date* | | | |
 
 ## Promotion
 
-> _How will the event be promoted (social media, email lists, etc.)? Include relevant links to social media posts once they have been created._
+### Invitation design assets
 
-_[Enter promotion plan here]_
+#### Flyers/Posters/Invitation graphics/Banners
 
-## Design Deliverables
+**ADD files** 
 
-> _Include links to final design assets._
+Distributed through [Luma registration page, Linkedin, Bluesky, Email invitations, Printed, Registration forms, Calendar invites].
 
-_[Enter links here]_
 
-## Risks
 
-> _What engagement/communications risks exist (e.g., low open rates, missed deadlines, approval delays)? How will they be mitigated?_
 
-_[Enter identified engagement risks here]_
 
