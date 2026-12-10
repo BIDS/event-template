@@ -6,7 +6,7 @@
 | Event operation | Low risk of AV malfunctioning | Run AV tests before event |
 | Budget |  |  |
 | Attendance | Lower attendance rate due to potential rain on D-Day  | Send out event reminders with directions and parking. Prepare coat racks and umbrella stands. |
-| Guest | Low risk of guest speaker no-showing due to travel/health issues | Set extra discussion time and ask BIDS directors to present | |
+| Guest | Low risk of guest speaker no-showing due to travel/health issues | Set aside extra discussion time and prepare audience engagement activities | |
 | Retention | | |
-| Meals | Low risk of catering being delayed | Double check with vendor on the day-of, and serve refreshments first|
+| Meals | Low risk of catering being delayed | Confirm with vendor on the day-of, and serve refreshments meanwhile |
 | Security | | |
