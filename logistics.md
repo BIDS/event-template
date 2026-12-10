@@ -1,14 +1,19 @@
-# Event: [Name] Logistics
+# Logistics
 
-## Basic Event Information
-
+:::{important} Basic Event Information
 Date(s): 
 
 Venue:
 
 Type of event: _[in person, virtual, hybrid]_
 
-## Schedule 
+Run of Show: [template](https://docs.google.com/spreadsheets/d/1nwm8875hMey3EVoyFyHabOJoZ2SKuzzSUmfH6IDahbY/edit?gid=492676908#gid=492676908) **to be customized**
+
+Meal plan: _[On-site/off-site/No meals provided - Lunch/Dinner/Refreshments]_
+
+:::
+
+## Agenda 
 
 Set-up time: 
 
@@ -18,21 +23,35 @@ Event end time:
 
 Tear-down time:  
 
+Programs: _[Opening remarks, breakout sessions, food and mingle, keynotes, group photo, demo, etc.]_
+
 ## Venue
 
-> _Capture notes on venue, including final decision on venue, and any relevant links to contracts or agreements._
+Location:
 
-_[Enter information here]_
+<!--
+If is external venue:
+Vendor info/contact:
+Vendor notes:
+Last tear-down time:
+-->
 
-### A/V Needs
+## Layout
 
-> _Enter any additional notes related to A/V needs._
+* _[Banquet style, auditorium style, cocktail style, classroom style. chevron style, U-shaped style, round table style, boardroom style, hollow square style]_
+* Breakout room needs:
 
-Is this event going to be recorded? _[Yes/No]_
+## AV
 
+| AV | Needed? | Notes/Links |
+| --------- | -- | ----- |
+| Recording |  | Check speaker/camera needs |
+| Transcription |  |  |
+| Slide show |  |  |
+| Microphone |  |  |
+
+<!--
 ## Vendors
-
-> _List any finalized vendors (photography, videography, captioning, post-production, security, etc.)._
 
 | Vendor Type | Vendor Name |
 |---|---|
@@ -42,53 +61,53 @@ Is this event going to be recorded? _[Yes/No]_
 | Post-production | |
 | Security | |
 
-_[Enter any vendor selection notes here]_
+__[Enter any vendor selection notes here]__
+-->
 
 ## Supplies
-
+<!--
 > _What additional supplies are needed?_
+-->
 
-_[Enter supply needs here]_
-
-## Layout
-
-> _What layout is required for the event?_
-
-_[Capture the preferred layout of the venue here.]_
-
-## Restaurant / Off-Site Meals
-
-> _Are any meals taking place outside the venue?_
-
-_[Enter restaurant reservation details here]_
+| Supplies | Needed? | Notes |
+| -------- | ------- | ----- |
+| Badges |  | BIDS default or organization specific design? |
+| Other supplies |  |  |
 
 ## On-Site Meals
 
+<!--
 > _What plans are made for meals at the venue?_
+-->
 
-| Event day | Meal | Plan | Vendor |
-| --------- | ---- | ---- | ------ |
+| Event day | Meal | Plan | Vendor | Dietary restrictions |
+| --------- | ---- | ---- | ------ | -------------------- |
+| Day 1 | Lunch |  |  |  |
 
-_[Enter details of meals held during the event at the venue.]_
+## Restaurant / Off-Site Meals
 
-## Agenda
+| Event day | Meal | Party size | Restaurant | Dietary restrictions | Reservation details |
+| --------- | ---- | ---- | ------ | -------------------- | --- |
+| Day 1 | Lunch |  |  |  |  |
 
->_Provide a link or copy of the agenda below._
+## Design Assets + Music
 
-_[Enter agenda link here.]_
+### Welcome slide:
 
-## Run of Show
+**ADD File**
 
->_Link the run of show, with any specific details noted here._
+### Slideshow:
 
-## Backup Plans
+**ADD File**
 
-> _What contingency plans exist for loss of venue or key personnel?_
+### Direction signs
 
-_[Enter backup plans here]_
+**ADD File**
 
-## Risks
+### Crowd photo release
 
-> _What logistical risks exist (e.g., venue cancellation, vendor delays, AV failure)? How will they be mitigated?_
+**ADD File**
 
-_[Enter identified logistical risks here]_
+### Music 
+
+**ADD link** to playlist
